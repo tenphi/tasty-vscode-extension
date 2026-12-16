@@ -31,17 +31,17 @@
   },
   "devDependencies": {
     "@changesets/changelog-github": "1.0.1",
-    "@changesets/cli": "3.0.3",
-    "@eslint/json": "2.1.0",
-    "@vscode/vsce": "4.0.0",
+    "@changesets/cli": "3.1.0",
+    "@eslint/json": "2.1.1",
+    "@vscode/vsce": "4.1.1",
     "@eslint/js": "10.0.1",
-    "eslint": "10.11.0",
-    "prettier": "3.9.8",
+    "eslint": "10.16.0",
+    "prettier": "3.10.1",
     "typescript": "7.0.2",
-    "@types/node": "22.20.4",
-    "vscode-textmate": "9.3.2",
+    "@types/node": "22.20.7",
+    "vscode-textmate": "9.4.0",
     "vscode-oniguruma": "2.0.1",
-    "globals": "17.12.0"
+    "globals": "17.15.0"
   },
   "contributes": {
     "grammars": [
